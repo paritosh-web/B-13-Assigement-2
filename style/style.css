@@ -1,0 +1,54 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.font-inter {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+}
+.logo h2{
+    font-size: 45px;
+    font-weight: 900;
+    color: #FFFFFF;
+    margin-left: 200px;
+}
+.color-orange{
+    background: linear-gradient(to right, #e02aff, #ff33cc, #ff8c00);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+header {
+    background-color: #412567;
+    /* padding-top: 50px; */
+}
+nav{
+    max-width: 1600px;
+    height: 92px;
+    /* border: 1px solid red; */
+    margin: 0px auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav .menu{
+    display: flex;
+    list-style-type: none;
+    gap: 51px;
+}
+nav .menu a{
+    font-size: 16px;
+    color: #FFFFFF;
+    text-decoration: none;
+}
+nav .subscribe-btn{
+    background: linear-gradient(to right, #ffcc33, #ff33cc);
+    font-size: 16px;
+    color: #FFFFFF;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    margin-right: 200px;
+}
